@@ -1,0 +1,281 @@
+{
+  "version": 1,
+  "species": [
+    {
+      "id": "monstera_deliciosa",
+      "common_name": "Monstera Deliciosa",
+      "scientific_name": "Monstera deliciosa",
+      "aliases": ["Swiss Cheese Plant", "Split-Leaf Philodendron", "Fruit Salad Plant"],
+      "short_description": "Tropical climbing foliage plant known for glossy fenestrated leaves.",
+      "light_guidance": "Generally prefers bright, indirect indoor light. Strong direct afternoon sun can scorch leaves.",
+      "watering_guidance": "Usually benefits from watering when the top 3–5 cm of potting mix feels dry. Avoid letting roots stand in water.",
+      "feeding_guidance": "Can be lightly fed every 4–6 weeks during active spring and summer growth.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Check soil and water",
+          "instructions": "Feel the top 3–5 cm of soil before watering thoroughly and draining excess.",
+          "interval_days": 7
+        },
+        {
+          "task_type": "light_check",
+          "title": "Rotate pot for even light",
+          "instructions": "Turn the pot a quarter turn so stems grow evenly toward indirect light.",
+          "interval_days": 14
+        },
+        {
+          "task_type": "feeding",
+          "title": "Feed during growing season",
+          "instructions": "Apply diluted balanced houseplant fertilizer if actively producing new leaves.",
+          "interval_days": 30
+        }
+      ]
+    },
+    {
+      "id": "golden_pothos",
+      "common_name": "Golden Pothos",
+      "scientific_name": "Epipremnum aureum",
+      "aliases": ["Devil's Ivy", "Pothos", "Money Plant"],
+      "short_description": "Adaptable trailing vine with heart-shaped variegated foliage.",
+      "light_guidance": "Tolerates medium to bright indirect light; variegation often fades in dim corners.",
+      "watering_guidance": "Allow the top 2–3 cm of soil to dry between waterings. Drooping leaves can signal thirst or saturated roots—check soil moisture first.",
+      "feeding_guidance": "Optional light feeding once every 4–6 weeks in warmer months.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Check soil moisture and water",
+          "instructions": "Water when the top 2–3 cm of soil is dry to the touch.",
+          "interval_days": 7
+        },
+        {
+          "task_type": "feeding",
+          "title": "Optional light fertilizer",
+          "instructions": "Use half-strength liquid feed only during active spring/summer growth.",
+          "interval_days": 35
+        }
+      ]
+    },
+    {
+      "id": "snake_plant",
+      "common_name": "Snake Plant",
+      "scientific_name": "Dracaena trifasciata",
+      "aliases": ["Sansevieria", "Mother-in-Law's Tongue", "Viper's Bowstring Hemp"],
+      "short_description": "Upright architectural succulent with stiff, sword-shaped leaves.",
+      "light_guidance": "Adapts to low through bright indirect light; avoid sudden intense direct sun.",
+      "watering_guidance": "Prefers soil to dry thoroughly between waterings. Overwatering is a common cause of soft, yellowing bases.",
+      "feeding_guidance": "Needs very little fertilizer; optional diluted feed once or twice in spring/summer.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Check dryness before watering",
+          "instructions": "Confirm the potting mix is dry nearly all the way down before watering lightly.",
+          "interval_days": 14
+        },
+        {
+          "task_type": "light_check",
+          "title": "Wipe dust from leaves",
+          "instructions": "Gently wipe leaves with a damp cloth so light reaches the surface.",
+          "interval_days": 30
+        }
+      ]
+    },
+    {
+      "id": "peace_lily",
+      "common_name": "Peace Lily",
+      "scientific_name": "Spathiphyllum wallisii",
+      "aliases": ["Spathiphyllum", "Closet Plant", "White Sail"],
+      "short_description": "Lush shade-tolerant foliage plant with occasional white spathes.",
+      "light_guidance": "Prefers medium to bright indirect light and shelter from harsh sun or cold drafts.",
+      "watering_guidance": "Likes lightly moist (not soggy) soil. Check the top 2 cm; slight leaf droop often recovers quickly after watering.",
+      "feeding_guidance": "Light balanced feeding every 6 weeks during spring and summer.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Check top soil and water",
+          "instructions": "Water when the top 2 cm feels barely dry; empty the saucer after draining.",
+          "interval_days": 5
+        },
+        {
+          "task_type": "pruning",
+          "title": "Trim faded blooms and dry tips",
+          "instructions": "Snip spent flower stalks near the base with clean scissors.",
+          "interval_days": 21
+        }
+      ]
+    },
+    {
+      "id": "zz_plant",
+      "common_name": "ZZ Plant",
+      "scientific_name": "Zamioculcas zamiifolia",
+      "aliases": ["Zanzibar Gem", "Eternity Plant", "Aroid Palm"],
+      "short_description": "Drought-resilient plant with glossy dark leaflets and water-storing rhizomes.",
+      "light_guidance": "Grows well in medium to bright indirect light and tolerates lower indoor light.",
+      "watering_guidance": "Allow the pot to dry almost completely between waterings, especially in cooler or dimmer rooms.",
+      "feeding_guidance": "Minimal feeding needed; diluted fertilizer every 6–8 weeks in spring/summer is plenty.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Verify dry soil and water",
+          "instructions": "Water only if soil feels dry deep in the pot.",
+          "interval_days": 14
+        }
+      ]
+    },
+    {
+      "id": "spider_plant",
+      "common_name": "Spider Plant",
+      "scientific_name": "Chlorophytum comosum",
+      "aliases": ["Airplane Plant", "Ribbon Plant", "Spider Ivy"],
+      "short_description": "Arching striped foliage plant that often produces trailing plantlets.",
+      "light_guidance": "Prefers bright to medium indirect light.",
+      "watering_guidance": "Water when the top 2–3 cm of soil dries. Sensitive to fluoride/salts in tap water—brown leaf tips are common and usually cosmetic.",
+      "feeding_guidance": "Feed lightly every 4 weeks during spring and summer.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Check soil and water",
+          "instructions": "Water thoroughly when the top 2–3 cm of mix feels dry.",
+          "interval_days": 7
+        },
+        {
+          "task_type": "feeding",
+          "title": "Light seasonal feeding",
+          "instructions": "Apply diluted houseplant food if the plant is actively growing.",
+          "interval_days": 28
+        }
+      ]
+    },
+    {
+      "id": "fiddle_leaf_fig",
+      "common_name": "Fiddle Leaf Fig",
+      "scientific_name": "Ficus lyrata",
+      "aliases": ["Ficus Lyrata", "Banjo Fig"],
+      "short_description": "Broad-leaved indoor tree with sculptural violin-shaped foliage.",
+      "light_guidance": "Needs bright, consistent indirect light near a window. Avoid frequent relocation or cold drafts.",
+      "watering_guidance": "Water when the top 4–5 cm of soil is dry. Ensure pot drainage holes remain clear.",
+      "feeding_guidance": "Feed monthly during spring and summer when new leaves emerge.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Check deep soil and water",
+          "instructions": "Test 4–5 cm down; water evenly until water drains from the base.",
+          "interval_days": 9
+        },
+        {
+          "task_type": "light_check",
+          "title": "Dust broad leaves and rotate",
+          "instructions": "Wipe leaves gently with a soft damp cloth and rotate slightly.",
+          "interval_days": 14
+        }
+      ]
+    },
+    {
+      "id": "rubber_plant",
+      "common_name": "Rubber Plant",
+      "scientific_name": "Ficus elastica",
+      "aliases": ["Rubber Fig", "Rubber Tree", "Burgundy Ficus"],
+      "short_description": "Sturdy indoor ficus with thick, waxy leaves.",
+      "light_guidance": "Thrives in bright, indirect light. Darker foliage varieties appreciate plenty of filtered light.",
+      "watering_guidance": "Let the top 3–4 cm of soil dry before watering; reduce frequency in winter.",
+      "feeding_guidance": "Balanced liquid fertilizer every 4–6 weeks in warm months.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Check top soil and water",
+          "instructions": "Water when the upper 3–4 cm of soil is dry.",
+          "interval_days": 8
+        },
+        {
+          "task_type": "light_check",
+          "title": "Clean waxy leaves",
+          "instructions": "Wipe dust off leaves with a lukewarm damp cloth.",
+          "interval_days": 21
+        }
+      ]
+    },
+    {
+      "id": "aloe_vera",
+      "common_name": "Aloe Vera",
+      "scientific_name": "Aloe vera",
+      "aliases": ["Medicinal Aloe", "Burn Plant"],
+      "short_description": "Rosette-forming succulent with thick gel-filled leaves.",
+      "light_guidance": "Prefers bright, sunny indoor spots (acclimate gradually to direct sun).",
+      "watering_guidance": "Soak deeply only after the potting mix has dried out completely. Needs gritty, fast-draining soil.",
+      "feeding_guidance": "Optional diluted cactus/succulent fertilizer once or twice in spring/summer.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Check dry mix and soak",
+          "instructions": "Make sure soil is completely dry before watering; drain saucer promptly.",
+          "interval_days": 14
+        }
+      ]
+    },
+    {
+      "id": "boston_fern",
+      "common_name": "Boston Fern",
+      "scientific_name": "Nephrolepis exaltata",
+      "aliases": ["Sword Fern", "Tuber Ladder Fern"],
+      "short_description": "Feathery, arching fern well suited to humid indoor rooms.",
+      "light_guidance": "Prefers bright to medium indirect light out of direct sun.",
+      "watering_guidance": "Keep soil evenly damp—never bone dry or waterlogged. Benefits from higher indoor humidity.",
+      "feeding_guidance": "Lightly feed every 4–6 weeks during spring and summer.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Check dampness and water",
+          "instructions": "Water when the soil surface begins to feel barely dry.",
+          "interval_days": 4
+        },
+        {
+          "task_type": "pruning",
+          "title": "Tidy dry fronds",
+          "instructions": "Trim browned fronds cleanly at the base.",
+          "interval_days": 14
+        }
+      ]
+    },
+    {
+      "id": "calathea_orbifolia",
+      "common_name": "Calathea Orbifolia",
+      "scientific_name": "Goeppertia orbifolia",
+      "aliases": ["Prayer Plant", "Orbifolia", "Peacock Plant"],
+      "short_description": "Striped broad-leaf tropical plant whose leaves rise and fall daily.",
+      "light_guidance": "Prefers medium to bright indirect light; direct sun fades leaf markings.",
+      "watering_guidance": "Keep soil lightly moist and well-drained. Sensitive to hard tap water; filtered or rested water can help reduce crisp edges.",
+      "feeding_guidance": "Diluted balanced fertilizer monthly during spring and summer.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Check moisture and water",
+          "instructions": "Water when the top 2 cm starts to dry, avoiding soggy soil.",
+          "interval_days": 6
+        },
+        {
+          "task_type": "light_check",
+          "title": "Check humidity and leaf edges",
+          "instructions": "Inspect underside of leaves for dryness or pests and wipe dust gently.",
+          "interval_days": 14
+        }
+      ]
+    },
+    {
+      "id": "jade_plant",
+      "common_name": "Jade Plant",
+      "scientific_name": "Crassula ovata",
+      "aliases": ["Lucky Plant", "Money Tree", "Friendship Tree"],
+      "short_description": "Tree-like succulent with plump oval leaves and woody stems.",
+      "light_guidance": "Needs bright light, including a few hours of gentle direct sun if acclimated.",
+      "watering_guidance": "Allow soil to dry completely between waterings; plump leaves feel firm when hydrated.",
+      "feeding_guidance": "Optional diluted succulent fertilizer every 6–8 weeks in spring and summer.",
+      "default_tasks": [
+        {
+          "task_type": "watering",
+          "title": "Check soil dryness and water",
+          "instructions": "Water thoroughly only once the potting mix is fully dry.",
+          "interval_days": 14
+        }
+      ]
+    }
+  ]
+}
